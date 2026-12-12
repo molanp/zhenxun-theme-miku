@@ -1,107 +1,118 @@
 {
   "mode": "hybrid",
   "colors": {
-    "primary": "#39C5BB",
-    "primary_dark": "#258f88",
+    "primary": "#39c5bb",
+    "primary_dark": "#1f8a83",
     "text_light": "#ffffff",
-    "text_dark": "#333333",
-    "text_muted": "#666666",
-    "background_main": "#F0FAFF",
-    "background_card": "#fefefe",
-    "border_light": "#e5e5e5",
-    "border_dark": "#8f8f8f",
-    "accent_green": "#67C23A",
-    "accent_red": "#F56C6C",
-    "accent_warning": "#E8BB88",
-    "accent_blue": "#409EFF"
+    "text_dark": "#24393b",
+    "text_muted": "#5f7c7e",
+    "background_main": "#ffffff",
+    "background_card": "#effaf9",
+    "border_light": "#cdeeea",
+    "border_dark": "#7d9a9c",
+    "accent_green": "#67c23a",
+    "accent_red": "#f56c6c",
+    "accent_warning": "#f2c46d",
+    "accent_blue": "#409eff",
+    "success": "#67c23a",
+    "info": "#909399",
+    "error": "#f56c6c",
+    "warning": "#f2c46d"
   },
   "component_colors": {
+    "global": {
+      "page_bg_accent": { "value": "#bfeee9", "maps_to": "background_card" },
+      "code_background_dark": { "value": "#22393c", "maps_to": "text_dark" }
+    },
+    "bot_profile": {
+      "wrapper_bg": { "value": "#e3f7f5", "maps_to": "background_card" },
+      "border_main": { "value": "#9fdcd5", "maps_to": "border_light" },
+      "border_divider": { "value": "#b5e6e0", "maps_to": "border_light" },
+      "text_title": { "value": "#39c5bb", "maps_to": "primary" },
+      "text_content": { "value": "#2a7f79", "maps_to": "text_dark" },
+      "text_muted": { "value": "#8bb3b0", "maps_to": "text_muted" },
+      "item_bg": { "value": "#effaf9", "maps_to": "background_card" },
+      "text_strong": { "value": "#1f8a83", "maps_to": "primary_dark" },
+      "notes_text": { "value": "#3f6164", "maps_to": "text_muted" },
+      "notes_bg": { "value": "#e6f6f4", "maps_to": "background_card" }
+    },
     "my_info": {
-      "primary": { "value": "#39C5BB", "maps_to": "primary" },
-      "accent": { "value": "#39C5BB", "maps_to": "primary" },
-      "tag_bg": { "value": "#E8BB88", "maps_to": "accent_warning" },
-      "menu_text": { "value": "#754E43", "maps_to": "text_dark" }
+      "primary": { "value": "#39c5bb", "maps_to": "primary" },
+      "accent": { "value": "#4fb8b0", "maps_to": "primary" },
+      "tag_bg": { "value": "#f2c46d", "maps_to": "accent_warning" },
+      "menu_text": { "value": "#24393b", "maps_to": "text_dark" }
     },
     "sign": {
-      "page_bg": { "value": "#e0f7f5", "maps_to": "background_card" },
-      "avatar_shadow": { "value": "#a0ddd8", "maps_to": "border_light" },
-      "nickname_text": { "value": "#39C5BB", "maps_to": "primary" },
-      "primary": { "value": "#39C5BB", "maps_to": "primary" },
-      "primary_dark": { "value": "#258f88", "maps_to": "primary_dark" },
-      "divider": { "value": "#6dd6ce", "maps_to": "border_light" },
-      "progress_border": { "value": "#a0ddd8", "maps_to": "border_light" }
+      "page_bg": { "value": "#e3f7f5", "maps_to": "background_card" },
+      "avatar_shadow": { "value": "#9fdcd5", "maps_to": "border_light" },
+      "nickname_text": { "value": "#2aa59c", "maps_to": "primary" },
+      "primary": { "value": "#39c5bb", "maps_to": "primary" },
+      "primary_dark": { "value": "#1d5f5b", "maps_to": "primary_dark" },
+      "divider": { "value": "#6fd3ca", "maps_to": "border_light" },
+      "progress_border": { "value": "#9fdcd5", "maps_to": "border_light" }
     },
     "mahiro_bank": {
-      "gradient_start": { "value": "#39C5BB", "maps_to": "primary" },
-      "gradient_end": { "value": "#e0f7f5", "maps_to": "primary" },
-      "header_text_light": { "value": "#f0fcfa", "maps_to": "text_light" },
+      "gradient_start": { "value": "#8fe0d8", "maps_to": "primary" },
+      "gradient_end": { "value": "#dcf5f2", "maps_to": "primary" },
+      "header_text_light": { "value": "#effcfa", "maps_to": "text_light" },
       "avatar_bg": { "value": "#e6e6e6", "maps_to": "background_main" },
-      "deco_bg": { "value": "#e0f7f5", "maps_to": "background_card" },
-      "accent": { "value": "#6dd6ce", "maps_to": "primary" },
-      "record_title": { "value": "#258f88", "maps_to": "primary_dark" },
-      "dashed_border": { "value": "#a0ddd8", "maps_to": "border_light" },
+      "deco_bg": { "value": "#dcf2f0", "maps_to": "background_card" },
+      "accent": { "value": "#a6e6df", "maps_to": "primary" },
+      "record_title": { "value": "#1f8a83", "maps_to": "primary_dark" },
+      "dashed_border": { "value": "#c6e6e2", "maps_to": "border_light" },
       "status_expired_bg": { "value": "#cccccc", "maps_to": "text_muted" },
       "scrollbar_track": { "value": "#f1f1f1", "maps_to": "background_main" },
-      "scrollbar_thumb_hover": { "value": "#39C5BB", "maps_to": "primary" }
+      "scrollbar_thumb_hover": { "value": "#8fd6ce", "maps_to": "primary" }
     },
     "plugin_help_page": {
-      "header_bg": { "value": "#39C5BB", "maps_to": "primary" },
-      "category_bg": { "value": "#e0f7f5", "maps_to": "background_card" },
-      "card_title": { "value": "#258f88", "maps_to": "primary_dark" },
-      "card_bg": { "value": "#f5fdfc", "maps_to": "background_card" },
-      "card_border": { "value": "#d0f0ed", "maps_to": "border_light" },
-      "usage_bg": { "value": "#2a7d77", "maps_to": "primary_dark" },
-      "usage_text": { "value": "#e7e7e7", "maps_to": "text_light" },
-      "usage_border": { "value": "#a0ddd8", "maps_to": "border_light" }
+      "header_bg": { "value": "#39c5bb", "maps_to": "primary" },
+      "category_bg": { "value": "#c3eee9", "maps_to": "background_card" },
+      "card_title": { "value": "#1f8a83", "maps_to": "primary_dark" },
+      "card_bg": { "value": "#effaf9", "maps_to": "background_card" },
+      "card_border": { "value": "#dcf5f2", "maps_to": "border_light" },
+      "usage_bg": { "value": "#22393c", "maps_to": "text_dark" },
+      "usage_text": { "value": "#e7f3f2", "maps_to": "text_light" },
+      "usage_border": { "value": "#a6e2db", "maps_to": "border_light" }
     },
     "plugin_menu": {
-      "header_bg": { "value": "#39C5BB", "maps_to": "primary" },
+      "header_bg": { "value": "#39c5bb", "maps_to": "primary" },
       "text_light": { "value": "#f0f0f0", "maps_to": "text_light" },
-      "category_card_bg": {
-        "value": "rgba(255, 255, 255, 0.9)",
-        "maps_to": "background_main"
-      },
-      "category_card_border": {
-        "value": "rgba(57, 197, 187, 0.2)",
-        "maps_to": "border_light"
-      },
-      "item_bg": {
-        "value": "rgba(57, 197, 187, 0.05)",
-        "maps_to": "background_card"
-      }
+      "category_card_bg": { "value": "rgba(255, 255, 255, 0.9)", "maps_to": "background_main" },
+      "category_card_border": { "value": "rgba(57, 197, 187, 0.22)", "maps_to": "border_light" },
+      "item_bg": { "value": "rgba(57, 197, 187, 0.06)", "maps_to": "background_card" }
     },
     "table": {
-      "header_text": { "value": "#258f88", "maps_to": "primary_dark" },
-      "table_bg": { "value": "#FFFFFF", "maps_to": "background_main" },
-      "row_even_bg": { "value": "#f6f8fa", "maps_to": "background_card" },
-      "bg": { "value": "#FFFFFF", "maps_to": "background_main" },
-      "container_bg": { "value": "#EAEDF2", "maps_to": "background_card" }
+      "header_text": { "value": "#1f8a83", "maps_to": "primary_dark" },
+      "table_bg": { "value": "#ffffff", "maps_to": "background_main" },
+      "row_even_bg": { "value": "#f3faf9", "maps_to": "background_card" },
+      "bg": { "value": "#ffffff", "maps_to": "background_main" },
+      "container_bg": { "value": "#e6f4f3", "maps_to": "background_card" }
     },
     "header": {
-      "text": { "value": "#334762", "maps_to": "text_dark" }
+      "text": { "value": "#24393b", "maps_to": "text_dark" }
     },
     "tip": {
-      "text": { "value": "#666666", "maps_to": "text_muted" }
+      "text": { "value": "#5f7c7e", "maps_to": "text_muted" }
     },
     "shop": {
-      "page_bg": { "value": "#e0f7f5", "maps_to": "background_card" },
-      "primary_text": { "value": "#39C5BB", "maps_to": "primary" },
-      "card_bg_inner": { "value": "#258f88", "maps_to": "primary_dark" },
-      "card_border_inner": { "value": "#1e736e", "maps_to": "primary_dark" },
-      "card_bg_outer": { "value": "#6dd6ce", "maps_to": "primary" },
-      "card_border_outer": { "value": "#258f88", "maps_to": "primary_dark" },
-      "item_bg": { "value": "#c5f0ed", "maps_to": "background_card" },
-      "item_border": { "value": "#258f88", "maps_to": "primary_dark" },
-      "item_deco": { "value": "#6dd6ce", "maps_to": "primary" },
-      "button_bg": { "value": "#39C5BB", "maps_to": "primary" },
-      "line_dark": { "value": "#1e736e", "maps_to": "primary_dark" }
+      "page_bg": { "value": "#e3f7f5", "maps_to": "background_card" },
+      "primary_text": { "value": "#2aa59c", "maps_to": "primary" },
+      "card_bg_inner": { "value": "#2f9d95", "maps_to": "primary_dark" },
+      "card_border_inner": { "value": "#25857e", "maps_to": "primary_dark" },
+      "card_bg_outer": { "value": "#7fd8d0", "maps_to": "primary" },
+      "card_border_outer": { "value": "#1b5f5b", "maps_to": "primary_dark" },
+      "item_bg": { "value": "#cdf1ed", "maps_to": "background_card" },
+      "item_border": { "value": "#2a7f79", "maps_to": "primary_dark" },
+      "item_deco": { "value": "#8fdcd4", "maps_to": "primary" },
+      "button_bg": { "value": "#39c5bb", "maps_to": "primary" },
+      "line_dark": { "value": "#1b5f5b", "maps_to": "primary_dark" }
     },
     "check": {
-      "title_bg": { "value": "#39C5BB", "maps_to": "primary" },
-      "process_border": { "value": "#39C5BB", "maps_to": "primary" },
-      "network_text": { "value": "#39C5BB", "maps_to": "primary" },
-      "data_status_text": { "value": "#39C5BB", "maps_to": "primary" },
-      "tip_text": { "value": "#6dd6ce", "maps_to": "text_muted" }
+      "title_bg": { "value": "#39c5bb", "maps_to": "primary" },
+      "process_border": { "value": "#39c5bb", "maps_to": "primary" },
+      "network_text": { "value": "#2aa59c", "maps_to": "primary" },
+      "data_status_text": { "value": "#2aa59c", "maps_to": "primary" },
+      "tip_text": { "value": "#9fd8d2", "maps_to": "text_muted" }
     }
   }
 }

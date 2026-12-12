@@ -1,0 +1,19 @@
+/*
+ * Hand-written Miku tweaks, for what tools/gen_overrides.py can't scope safely.
+ * Selectors start with `html` so they beat the page's own rules.
+ */
+
+/* --- shared page tokens whose original values differ between pages --- */
+html .page { --shadow: 0 6px 20px rgba(31, 138, 131, 0.1); color: var(--ink, #28393c); }
+html .page.night { color: var(--ink, #e3ebef); }
+html .night .card { border-color: #2b3d45; }
+
+/* check (and sign, which shares .wrapper tokens; both want a deep teal ink) */
+html .wrapper { --ink: var(--color-sign-primary-dark); }
+html .wrapper.night { --ink: #e3f1f0; border-color: #2b3d45; outline-color: #263840; }
+
+/* --- my_info: side tabs use inline background colors --- */
+html .menu-item:nth-child(1) { background-color: #39c5bb !important; color: #fff; }
+html .menu-item:nth-child(2) { background-color: #86dad2 !important; }
+html .menu-item:nth-child(3) { background-color: #b7e9e3 !important; }
+html .menu-item:nth-child(4) { background-color: #dcf4f1 !important; }
